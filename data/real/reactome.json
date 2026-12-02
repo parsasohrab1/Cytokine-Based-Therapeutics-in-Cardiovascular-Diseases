@@ -1,0 +1,218 @@
+[
+  {
+    "query": "Interleukin-1 signaling",
+    "hits": [
+      {
+        "stId": "R-HSA-9020702",
+        "name": "Interleukin-1 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-446652",
+        "name": "Interleukin-1 family signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-448706",
+        "name": "Interleukin-1 processing",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9020558",
+        "name": "Interleukin-2 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-8985947",
+        "name": "Interleukin-9 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-1059683",
+        "name": "Interleukin-6 signaling",
+        "type": "Pathway"
+      }
+    ],
+    "source": "Reactome Content Service"
+  },
+  {
+    "query": "Interleukin-6 signaling",
+    "hits": [
+      {
+        "stId": "R-HSA-1059683",
+        "name": "Interleukin-6 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-6783589",
+        "name": "Interleukin-6 family signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9020702",
+        "name": "Interleukin-1 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9020558",
+        "name": "Interleukin-2 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-8985947",
+        "name": "Interleukin-9 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-1266695",
+        "name": "Interleukin-7 signaling",
+        "type": "Pathway"
+      }
+    ],
+    "source": "Reactome Content Service"
+  },
+  {
+    "query": "TNF signaling",
+    "hits": [
+      {
+        "stId": "R-HSA-75893",
+        "name": "TNF signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-449147",
+        "name": "Signaling by Interleukins",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-2028269",
+        "name": "Signaling by Hippo",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-5654736",
+        "name": "Signaling by FGFR1",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-5654741",
+        "name": "Signaling by FGFR3",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-5654743",
+        "name": "Signaling by FGFR4",
+        "type": "Pathway"
+      }
+    ],
+    "source": "Reactome Content Service"
+  },
+  {
+    "query": "Interleukin-10 signaling",
+    "hits": [
+      {
+        "stId": "R-HSA-6783783",
+        "name": "Interleukin-10 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9020702",
+        "name": "Interleukin-1 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9020558",
+        "name": "Interleukin-2 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-8985947",
+        "name": "Interleukin-9 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-1059683",
+        "name": "Interleukin-6 signaling",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-1266695",
+        "name": "Interleukin-7 signaling",
+        "type": "Pathway"
+      }
+    ],
+    "source": "Reactome Content Service"
+  },
+  {
+    "query": "NLRP3 inflammasome",
+    "hits": [
+      {
+        "stId": "R-HSA-844456",
+        "name": "The NLRP3 inflammasome",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-844455",
+        "name": "The NLRP1 inflammasome",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-844623",
+        "name": "The IPAF inflammasome",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-844615",
+        "name": "The AIM2 inflammasome",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9948011",
+        "name": "CASP5 inflammasome assembly",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9948001",
+        "name": "CASP4 inflammasome assembly",
+        "type": "Pathway"
+      }
+    ],
+    "source": "Reactome Content Service"
+  },
+  {
+    "query": "Chemokine receptors bind chemokines",
+    "hits": [
+      {
+        "stId": "R-HSA-380108",
+        "name": "Chemokine receptors bind chemokines",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-3249367",
+        "name": "STAT6-mediated induction of chemokines",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-9010642",
+        "name": "ROBO receptors bind AKAP5",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-380095",
+        "name": "Tachykinin receptors bind tachykinins",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-5669034",
+        "name": "TNFs bind their physiological receptors",
+        "type": "Pathway"
+      },
+      {
+        "stId": "R-HSA-391906",
+        "name": "Leukotriene receptors",
+        "type": "Pathway"
+      }
+    ],
+    "source": "Reactome Content Service"
+  }
+]

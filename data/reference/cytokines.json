@@ -1,0 +1,16 @@
+[
+  {"symbol": "IL1B", "name": "Interleukin-1 beta", "uniprot_hint": "P01584", "entrez_hint": "3553", "note": "NLRP3-dependent cytokine. Hepatic IL-6/CRP induction links it to residual atherosclerotic risk."},
+  {"symbol": "IL1A", "name": "Interleukin-1 alpha", "uniprot_hint": "P01583", "entrez_hint": "3552", "note": "Alarmin released by injured vascular cells. Less outcome-level drug evidence than IL-1β."},
+  {"symbol": "IL1RN", "name": "Interleukin-1 receptor antagonist", "uniprot_hint": "P18510", "entrez_hint": "3557", "note": "Endogenous IL-1 receptor antagonist. Anakinra is the recombinant drug form."},
+  {"symbol": "IL6", "name": "Interleukin-6", "uniprot_hint": "P05231", "entrez_hint": "3569", "note": "Downstream of IL-1β and a driver of hepatic CRP. Ligand blockade lowers hs-CRP in people at high atherosclerotic risk."},
+  {"symbol": "IL6R", "name": "Interleukin-6 receptor", "uniprot_hint": "P08887", "entrez_hint": "3570", "note": "Receptor targeted by tocilizumab. Genetic IL6R variants support a causal CRP path."},
+  {"symbol": "TNF", "name": "Tumor necrosis factor", "uniprot_hint": "P01375", "entrez_hint": "7124", "note": "Blocked in HFrEF by infliximab and etanercept with harm or futility, not benefit."},
+  {"symbol": "IL18", "name": "Interleukin-18", "uniprot_hint": "Q14116", "entrez_hint": "3606", "note": "Inflammasome-related cytokine associated with cardiovascular risk in cohorts. No curated outcome trial."},
+  {"symbol": "IL10", "name": "Interleukin-10", "uniprot_hint": "P22301", "entrez_hint": "3586", "note": "Anti-inflammatory cytokine. Replacement strategies lack a positive HFrEF outcome trial in this set."},
+  {"symbol": "TGFB1", "name": "Transforming growth factor beta-1", "uniprot_hint": "P01137", "entrez_hint": "7040", "note": "Context-dependent in cardiac fibrosis: timing and cell type change the direction of effect."},
+  {"symbol": "CRP", "name": "C-reactive protein", "uniprot_hint": "P02741", "entrez_hint": "1401", "note": "Clinical biomarker of the IL-1/IL-6 axis. Not treated here as a causal drug target."},
+  {"symbol": "NLRP3", "name": "NLR family pyrin domain containing 3", "uniprot_hint": "Q96P20", "entrez_hint": "114548", "note": "Inflammasome sensor upstream of IL-1β. Colchicine touches this axis but is not a selective NLRP3 inhibitor."},
+  {"symbol": "CCL2", "name": "C-C motif chemokine ligand 2", "uniprot_hint": "P13500", "entrez_hint": "6347", "note": "Monocyte chemoattractant implicated in post-infarct remodeling."},
+  {"symbol": "CXCL8", "name": "C-X-C motif chemokine ligand 8", "uniprot_hint": "P10145", "entrez_hint": "3576", "note": "Neutrophil chemokine. No curated cardiovascular outcome trial."},
+  {"symbol": "IL17A", "name": "Interleukin-17A", "uniprot_hint": "Q16552", "entrez_hint": "3605", "note": "Studied in mouse atherosclerosis. No curated human cardiovascular outcome trial."}
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "CANTOS",
+    "pmid": "28845751",
+    "doi": "10.1056/nejmoa1707914",
+    "title": "Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease.",
+    "year": 2017,
+    "journal": "N Engl J Med",
+    "nct_id": "NCT01327846",
+    "drugs": [
+      "canakinumab"
+    ],
+    "genes": [
+      "IL1B"
+    ],
+    "action": "inhibit",
+    "modality": "antibody",
+    "specificity": "direct",
+    "population": "prior_mi",
+    "endpoint_class": "hard_cv",
+    "outcome": "positive",
+    "safety_note": "Fatal infection and neutropenia were more common than with placebo.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "CIRT",
+    "pmid": "30415610",
+    "doi": "10.1056/nejmoa1809798",
+    "title": "Low-Dose Methotrexate for the Prevention of Atherosclerotic Events.",
+    "year": 2019,
+    "journal": "N Engl J Med",
+    "nct_id": "NCT01594333",
+    "drugs": [
+      "methotrexate"
+    ],
+    "genes": [
+      "CRP"
+    ],
+    "action": "inhibit",
+    "modality": "broad_anti_inflammatory",
+    "specificity": "direct",
+    "population": "prior_mi",
+    "endpoint_class": "hard_cv",
+    "outcome": "neutral",
+    "safety_note": "No reduction in cardiovascular events versus placebo.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "COLCOT",
+    "pmid": "31733140",
+    "doi": "10.1056/nejmoa1912388",
+    "title": "Efficacy and Safety of Low-Dose Colchicine after Myocardial Infarction.",
+    "year": 2019,
+    "journal": "N Engl J Med",
+    "nct_id": "NCT02551094",
+    "drugs": [
+      "colchicine"
+    ],
+    "genes": [
+      "NLRP3",
+      "IL1B"
+    ],
+    "action": "inhibit",
+    "modality": "small_molecule",
+    "specificity": "indirect",
+    "population": "post_mi",
+    "endpoint_class": "hard_cv",
+    "outcome": "positive",
+    "safety_note": "Pneumonia signal reported; drug is not a selective cytokine antibody.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "LODOCO2",
+    "pmid": "32865380",
+    "doi": "10.1056/nejmoa2021372",
+    "title": "Colchicine in Patients with Chronic Coronary Disease.",
+    "year": 2020,
+    "journal": "N Engl J Med",
+    "nct_id": "",
+    "drugs": [
+      "colchicine"
+    ],
+    "genes": [
+      "NLRP3",
+      "IL1B"
+    ],
+    "action": "inhibit",
+    "modality": "small_molecule",
+    "specificity": "indirect",
+    "population": "stable_cad",
+    "endpoint_class": "hard_cv",
+    "outcome": "positive",
+    "safety_note": "Non-cardiovascular death imbalance was discussed; event composite was reduced.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "RESCUE",
+    "pmid": "34015342",
+    "doi": "10.1016/s0140-6736(21)00520-1",
+    "title": "IL-6 inhibition with ziltivekimab in patients at high atherosclerotic risk (RESCUE): a double-blind, randomised, placebo-controlled, phase 2 trial.",
+    "year": 2021,
+    "journal": "Lancet",
+    "nct_id": "",
+    "drugs": [
+      "ziltivekimab"
+    ],
+    "genes": [
+      "IL6"
+    ],
+    "action": "inhibit",
+    "modality": "antibody",
+    "specificity": "direct",
+    "population": "ckd_cad",
+    "endpoint_class": "surrogate",
+    "outcome": "positive",
+    "safety_note": "Primary result is hs-CRP reduction, not a hard event reduction.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "ATTACH",
+    "pmid": "12796126",
+    "doi": "10.1161/01.cir.0000077913.60364.d2",
+    "title": "Randomized, double-blind, placebo-controlled, pilot trial of infliximab, a chimeric monoclonal antibody to tumor necrosis factor-alpha, in patients with moderate-to-severe heart failure: results of the anti-TNF Therapy Against Congestive Heart Failure (ATTACH) trial.",
+    "year": 2003,
+    "journal": "Circulation",
+    "nct_id": "",
+    "drugs": [
+      "infliximab"
+    ],
+    "genes": [
+      "TNF"
+    ],
+    "action": "inhibit",
+    "modality": "antibody",
+    "specificity": "direct",
+    "population": "hfref",
+    "endpoint_class": "hard_cv",
+    "outcome": "harm",
+    "safety_note": "Higher-dose infliximab worsened clinical outcomes in heart failure.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "RENEWAL",
+    "pmid": "15023878",
+    "doi": "10.1161/01.cir.0000124490.27666.b2",
+    "title": "Targeted anticytokine therapy in patients with chronic heart failure: results of the Randomized Etanercept Worldwide Evaluation (RENEWAL).",
+    "year": 2004,
+    "journal": "Circulation",
+    "nct_id": "",
+    "drugs": [
+      "etanercept"
+    ],
+    "genes": [
+      "TNF"
+    ],
+    "action": "inhibit",
+    "modality": "recombinant",
+    "specificity": "direct",
+    "population": "hfref",
+    "endpoint_class": "hard_cv",
+    "outcome": "neutral",
+    "safety_note": "Programme stopped for futility. No clinical benefit of etanercept in heart failure.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "VCUART",
+    "pmid": "20451681",
+    "doi": "10.1016/j.amjcard.2009.12.059",
+    "title": "Interleukin-1 blockade with anakinra to prevent adverse cardiac remodeling after acute myocardial infarction (Virginia Commonwealth University Anakinra Remodeling Trial [VCU-ART] Pilot study).",
+    "year": 2010,
+    "journal": "Am J Cardiol",
+    "nct_id": "",
+    "drugs": [
+      "anakinra"
+    ],
+    "genes": [
+      "IL1B",
+      "IL1RN"
+    ],
+    "action": "inhibit",
+    "modality": "recombinant",
+    "specificity": "direct",
+    "population": "stemi",
+    "endpoint_class": "surrogate",
+    "outcome": "positive",
+    "safety_note": "Small pilot. CRP fell; the study was not powered for hard events.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  },
+  {
+    "id": "ASSAIL",
+    "pmid": "33858620",
+    "doi": "10.1016/j.jacc.2021.02.049",
+    "title": "Randomized Trial of Interleukin-6 Receptor Inhibition in Patients With\u00a0Acute ST-Segment Elevation Myocardial Infarction.",
+    "year": 2021,
+    "journal": "J Am Coll Cardiol",
+    "nct_id": "",
+    "drugs": [
+      "tocilizumab"
+    ],
+    "genes": [
+      "IL6R"
+    ],
+    "action": "inhibit",
+    "modality": "antibody",
+    "specificity": "direct",
+    "population": "stemi",
+    "endpoint_class": "surrogate",
+    "outcome": "positive",
+    "safety_note": "Myocardial salvage improved. Hard events were not the primary endpoint.",
+    "outcome_source": "curated_from_publication",
+    "resolved_from": "europepmc"
+  }
+]

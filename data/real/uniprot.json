@@ -1,0 +1,156 @@
+[
+  {
+    "gene": "IL1B",
+    "accession": "P01584",
+    "protein_name": "Interleukin-1 beta",
+    "length": 269,
+    "function": "Potent pro-inflammatory cytokine (PubMed:10653850, PubMed:12794819, PubMed:28331908, PubMed:3920526). Initially discovered as the major endogenous pyrogen, induces prostaglandin synthesis, neutrophil influx and activation, T-cell activation and cytokine production, B-cell activation and antibody production, and fibroblast proliferation and collagen production (PubMed:3920526). Promotes Th17 differentiation of T-cells. Synergizes with IL12/interleukin-12 to induce IFNG synthesis from T-helper 1 (",
+    "gene_names": [
+      "IL1B"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "IL1A",
+    "accession": "P01583",
+    "protein_name": "Interleukin-1 alpha",
+    "length": 271,
+    "function": "Cytokine constitutively present intracellularly in nearly all resting non-hematopoietic cells that plays an important role in inflammation and bridges the innate and adaptive immune systems (PubMed:26439902). After binding to its receptor IL1R1 together with its accessory protein IL1RAP, forms the high affinity interleukin-1 receptor complex (PubMed:17507369, PubMed:2950091). Signaling involves the recruitment of adapter molecules such as MYD88, IRAK1 or IRAK4 (PubMed:17507369). In turn, mediate",
+    "gene_names": [
+      "IL1A"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "IL1RN",
+    "accession": "P18510",
+    "protein_name": "Interleukin-1 receptor antagonist protein",
+    "length": 177,
+    "function": "Anti-inflammatory antagonist of interleukin-1 family of pro-inflammatory cytokines such as interleukin-1beta/IL1B and interleukin-1alpha/IL1A. Protects from immune dysregulation and uncontrolled systemic inflammation triggered by IL1 for a range of innate stimulatory agents such as pathogens",
+    "gene_names": [
+      "IL1RN"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "IL6",
+    "accession": "P05231",
+    "protein_name": "Interleukin-6",
+    "length": 212,
+    "function": "Cytokine with a wide variety of biological functions in immunity, tissue regeneration, and metabolism. Binds to IL6R, then the complex associates to the signaling subunit IL6ST/gp130 to trigger the intracellular IL6-signaling pathway (Probable). The interaction with the membrane-bound IL6R and IL6ST stimulates 'classic signaling', whereas the binding of IL6 and soluble IL6R to IL6ST stimulates 'trans-signaling'. Alternatively, 'cluster signaling' occurs when membrane-bound IL6:IL6R complexes on ",
+    "gene_names": [
+      "IL6"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "IL6R",
+    "accession": "P08887",
+    "protein_name": "Interleukin-6 receptor subunit alpha",
+    "length": 468,
+    "function": "Part of the receptor for interleukin 6. Binds to IL6 with low affinity, but does not transduce a signal (PubMed:28265003). Signal activation necessitate an association with IL6ST. Activation leads to the regulation of the immune response, acute-phase reactions and hematopoiesis (PubMed:30995492, PubMed:31235509). The interaction with membrane-bound IL6R and IL6ST stimulates 'classic signaling', the restricted expression of the IL6R limits classic IL6 signaling to only a few tissues such as the l",
+    "gene_names": [
+      "IL6R"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "TNF",
+    "accession": "P01375",
+    "protein_name": "Tumor necrosis factor",
+    "length": 233,
+    "function": "Cytokine that binds to TNFRSF1A/TNFR1 and TNFRSF1B/TNFBR, activating the tumor necrosis factor-mediated (TNF) signaling pathway (PubMed:16284179, PubMed:33495445, PubMed:3883195, PubMed:6392892, PubMed:9435233). The TNF signaling pathway acts as a master regulator of the immune system, which either (1) promotes cell survival and inflammation by activating the canonical NF-kappa-B pathway or (2) trigger programmed cell death (apoptosis and necroptosis) (PubMed:16284179). Impairs regulatory T-cell",
+    "gene_names": [
+      "TNF"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "IL18",
+    "accession": "Q14116",
+    "protein_name": "Interleukin-18",
+    "length": 193,
+    "function": "Pro-inflammatory cytokine primarily involved in epithelial barrier repair, polarized T-helper 1 (Th1) cell and natural killer (NK) cell immune responses (PubMed:10653850). Upon binding to IL18R1 and IL18RAP, forms a signaling ternary complex which activates NF-kappa-B, triggering synthesis of inflammatory mediators (PubMed:14528293, PubMed:25500532, PubMed:37993714). Synergizes with IL12/interleukin-12 to induce IFNG synthesis from T-helper 1 (Th1) cells and natural killer (NK) cells (PubMed:106",
+    "gene_names": [
+      "IL18"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "IL10",
+    "accession": "P22301",
+    "protein_name": "Interleukin-10",
+    "length": 178,
+    "function": "Major immune regulatory cytokine that acts on many cells of the immune system where it has profound anti-inflammatory functions, limiting excessive tissue disruption caused by inflammation. Mechanistically, IL10 binds to its heterotetrameric receptor comprising IL10RA and IL10RB leading to JAK1 and STAT2-mediated phosphorylation of STAT3 (PubMed:16982608). In turn, STAT3 translocates to the nucleus where it drives expression of anti-inflammatory mediators (PubMed:18025162). Targets antigen-prese",
+    "gene_names": [
+      "IL10"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "TGFB1",
+    "accession": "P01137",
+    "protein_name": "Transforming growth factor beta-1 proprotein",
+    "length": 390,
+    "function": "Transforming growth factor beta-1 proprotein: Precursor of the Latency-associated peptide (LAP) and Transforming growth factor beta-1 (TGF-beta-1) chains, which constitute the regulatory and active subunit of TGF-beta-1, respectively",
+    "gene_names": [
+      "TGFB1"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "CRP",
+    "accession": "P02741",
+    "protein_name": "C-reactive protein",
+    "length": 224,
+    "function": "Displays several functions associated with host defense: it promotes agglutination, bacterial capsular swelling, phagocytosis and complement fixation through its calcium-dependent binding to phosphorylcholine. Can interact with DNA and histones and may scavenge nuclear material released from damaged circulating cells",
+    "gene_names": [
+      "CRP"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "NLRP3",
+    "accession": "Q96P20",
+    "protein_name": "NACHT, LRR and PYD domains-containing protein 3",
+    "length": 1036,
+    "function": "Sensor component of the NLRP3 inflammasome, which mediates inflammasome activation in response to defects in membrane integrity, leading to secretion of inflammatory cytokines IL1B and IL18 and pyroptosis (PubMed:16407889, PubMed:18403674, PubMed:18604214, PubMed:23582325, PubMed:25686105, PubMed:27929086, PubMed:28656979, PubMed:28847925, PubMed:30487600, PubMed:30612879, PubMed:31086327, PubMed:31086329, PubMed:31189953, PubMed:33231615, PubMed:34133077, PubMed:34341353, PubMed:34512673, PubMe",
+    "gene_names": [
+      "NLRP3"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "CCL2",
+    "accession": "P13500",
+    "protein_name": "C-C motif chemokine 2",
+    "length": 99,
+    "function": "Acts as a ligand for C-C chemokine receptor CCR2 (PubMed:10529171, PubMed:10587439, PubMed:9837883). Signals through binding and activation of CCR2 and induces a strong chemotactic response and mobilization of intracellular calcium ions (PubMed:10587439, PubMed:9837883). Exhibits a chemotactic activity for monocytes and basophils but not neutrophils or eosinophils (PubMed:8195247, PubMed:8627182, PubMed:9792674). May be involved in the recruitment of monocytes into the arterial wall during the d",
+    "gene_names": [
+      "CCL2"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "CXCL8",
+    "accession": "P10145",
+    "protein_name": "Interleukin-8",
+    "length": 99,
+    "function": "Chemotactic factor that mediates inflammatory response by attracting neutrophils, basophils, and T-cells to clear pathogens and protect the host from infection (PubMed:18692776, PubMed:7636208). Also plays an important role in neutrophil activation (PubMed:2145175, PubMed:9623510). Released in response to an inflammatory stimulus, exerts its effect by binding to the G protein-coupled receptors CXCR1 and CXCR2, primarily found in neutrophils, monocytes and endothelial cells (PubMed:1840701, PubMe",
+    "gene_names": [
+      "CXCL8"
+    ],
+    "source": "UniProt REST"
+  },
+  {
+    "gene": "IL17A",
+    "accession": "Q16552",
+    "protein_name": "Interleukin-17A",
+    "length": 155,
+    "function": "Effector cytokine of innate and adaptive immune system involved in antimicrobial host defense and maintenance of tissue integrity (PubMed:24120361). Signals via IL17RA-IL17RC heterodimeric receptor complex, triggering homotypic interaction of IL17RA and IL17RC chains with TRAF3IP2 adapter. This leads to downstream TRAF6-mediated activation of NF-kappa-B and MAPkinase pathways ultimately resulting in transcriptional activation of cytokines, chemokines, antimicrobial peptides and matrix metallopro",
+    "gene_names": [
+      "IL17A"
+    ],
+    "source": "UniProt REST"
+  }
+]

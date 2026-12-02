@@ -1,0 +1,13 @@
+{
+  "seed": 20261202,
+  "synthetic": true,
+  "protocols": 120,
+  "mechanistic_studies": 180,
+  "biomarker_panels": 60,
+  "rubric_bands": {
+    "high": 2,
+    "low": 87,
+    "moderate": 31
+  },
+  "label_note": "rubric_band is an independent labeling function, not the output of the feasibility engine."
+}

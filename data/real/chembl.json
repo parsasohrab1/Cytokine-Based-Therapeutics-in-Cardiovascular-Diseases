@@ -1,0 +1,74 @@
+[
+  {
+    "query": "canakinumab",
+    "chembl_id": "CHEMBL1201834",
+    "pref_name": "CANAKINUMAB",
+    "max_phase": "4.0",
+    "molecule_type": "Antibody",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "anakinra",
+    "chembl_id": "CHEMBL1201570",
+    "pref_name": "ANAKINRA",
+    "max_phase": "4.0",
+    "molecule_type": "Protein",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "tocilizumab",
+    "chembl_id": "CHEMBL1237022",
+    "pref_name": "TOCILIZUMAB",
+    "max_phase": "4.0",
+    "molecule_type": "Antibody",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "infliximab",
+    "chembl_id": "CHEMBL1201581",
+    "pref_name": "INFLIXIMAB",
+    "max_phase": "4.0",
+    "molecule_type": "Antibody",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "etanercept",
+    "chembl_id": "CHEMBL1201572",
+    "pref_name": "ETANERCEPT",
+    "max_phase": "4.0",
+    "molecule_type": "Protein",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "ziltivekimab",
+    "chembl_id": "CHEMBL4297732",
+    "pref_name": "ZILTIVEKIMAB",
+    "max_phase": "3.0",
+    "molecule_type": "Antibody",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "colchicine",
+    "chembl_id": "CHEMBL107",
+    "pref_name": "COLCHICINE",
+    "max_phase": "4.0",
+    "molecule_type": "Small molecule",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "methotrexate",
+    "chembl_id": "CHEMBL2074969",
+    "pref_name": null,
+    "max_phase": null,
+    "molecule_type": "Small molecule",
+    "source": "ChEMBL"
+  },
+  {
+    "query": "rilonacept",
+    "chembl_id": "CHEMBL1201830",
+    "pref_name": "RILONACEPT",
+    "max_phase": "4.0",
+    "molecule_type": "Protein",
+    "source": "ChEMBL"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "retrieved_at": "2026-12-02T09:24:12+00:00",
+  "sources": {
+    "clinical_trials": "https://clinicaltrials.gov/api/v2/studies",
+    "uniprot": "https://rest.uniprot.org/",
+    "ncbi_gene": "https://mygene.info/",
+    "opentargets": "https://api.platform.opentargets.org/api/v4/graphql",
+    "reactome": "https://reactome.org/ContentService/",
+    "chembl": "https://www.ebi.ac.uk/chembl/api/data/",
+    "europepmc": "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+  },
+  "counts": {
+    "europepmc_landmarks": 9,
+    "clinical_trials": 307,
+    "uniprot": 14,
+    "ncbi_gene": 14,
+    "opentargets": 14,
+    "reactome": 6,
+    "chembl": 9,
+    "europepmc": 21
+  },
+  "files": {
+    "chembl.json": {
+      "bytes": 1706,
+      "sha256": "750790068c1989bb49a1a6c9f028547f23049f927a11e3577b6f9183722b8629"
+    },
+    "clinical_trials.json": {
+      "bytes": 342799,
+      "sha256": "c9916c9222460adb004819b9d993e72ecfb51ace4c792e9e776c51c3164fcfa9"
+    },
+    "europepmc.json": {
+      "bytes": 7174,
+      "sha256": "8268377f5a036c0eee75221c40dde7f86fdb812a5004e69affe0f3cc6ef7f1b7"
+    },
+    "ncbi_gene.json": {
+      "bytes": 9099,
+      "sha256": "2a450ad627fdcc1d21dc24503c569799d5f5012800dffcf5af11f45db95625fc"
+    },
+    "opentargets.json": {
+      "bytes": 9955,
+      "sha256": "48416b3ab679b66af5b40e2429fa5fc3a5357bf3b6b260260d545557e20e58ac"
+    },
+    "reactome.json": {
+      "bytes": 5196,
+      "sha256": "8d1893f1028b98c5eda3ba80ef05bbd21ddbc977a5b715f3d2a0dc4c0ce5cfc9"
+    },
+    "uniprot.json": {
+      "bytes": 9469,
+      "sha256": "ca576eda6b4d213bd6a1246f374601ff087372ec63ba2d944ea98095b8a00db1"
+    }
+  },
+  "errors": [],
+  "notes": [
+    "Registry records have no outcome label. Outcome labels stay in the curated landmark file.",
+    "Abstracts are not stored. Records keep title, identifier, and a short registry summary.",
+    "Upstream licenses: UniProt CC BY 4.0, Reactome CC BY 4.0, ChEMBL CC BY-SA 3.0, ClinicalTrials.gov public domain."
+  ]
+}

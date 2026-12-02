@@ -1,0 +1,375 @@
+[
+  {
+    "symbol": "IL1B",
+    "ensembl_id": "ENSG00000125538",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.13288306574338452
+      },
+      {
+        "disease_id": "MONDO_0005311",
+        "disease": "atherosclerosis",
+        "score": 0.11536451106219515
+      },
+      {
+        "disease_id": "MONDO_0004781",
+        "disease": "acute myocardial infarction",
+        "score": 0.09643046781135164
+      },
+      {
+        "disease_id": "MONDO_0004995",
+        "disease": "cardiovascular disorder",
+        "score": 0.0893779718797515
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "IL1A",
+    "ensembl_id": "ENSG00000115008",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.10506910993656722
+      },
+      {
+        "disease_id": "MONDO_0005068",
+        "disease": "myocardial infarction",
+        "score": 0.09567930245594645
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "IL1RN",
+    "ensembl_id": "ENSG00000136689",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.3728110147941303
+      },
+      {
+        "disease_id": "MONDO_0005045",
+        "disease": "hypertrophic cardiomyopathy",
+        "score": 0.23225137142800992
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "IL6",
+    "ensembl_id": "ENSG00000136244",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005311",
+        "disease": "atherosclerosis",
+        "score": 0.4572363359819395
+      },
+      {
+        "disease_id": "MONDO_0002869",
+        "disease": "heart valve disorder",
+        "score": 0.4087192695638444
+      },
+      {
+        "disease_id": "MONDO_0005252",
+        "disease": "heart failure",
+        "score": 0.3703780935138922
+      },
+      {
+        "disease_id": "MONDO_0021661",
+        "disease": "coronary atherosclerosis",
+        "score": 0.36985588359538407
+      },
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.28863141603820797
+      },
+      {
+        "disease_id": "MONDO_0004781",
+        "disease": "acute myocardial infarction",
+        "score": 0.2853389381019871
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "IL6R",
+    "ensembl_id": "ENSG00000160712",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.6013049347275676
+      },
+      {
+        "disease_id": "MONDO_0005068",
+        "disease": "myocardial infarction",
+        "score": 0.519819504818358
+      },
+      {
+        "disease_id": "MONDO_0021661",
+        "disease": "coronary atherosclerosis",
+        "score": 0.5011246805604846
+      },
+      {
+        "disease_id": "MONDO_0024644",
+        "disease": "myocardial ischemia",
+        "score": 0.4746679499583571
+      },
+      {
+        "disease_id": "MONDO_0005267",
+        "disease": "heart disorder",
+        "score": 0.45656318393638184
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "TNF",
+    "ensembl_id": "ENSG00000232810",
+    "associations": [
+      {
+        "disease_id": "MONDO_0024644",
+        "disease": "myocardial ischemia",
+        "score": 0.2799174942700764
+      },
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.12677820066999318
+      },
+      {
+        "disease_id": "MONDO_0004781",
+        "disease": "acute myocardial infarction",
+        "score": 0.11143956567368431
+      },
+      {
+        "disease_id": "MONDO_0005009",
+        "disease": "congestive heart failure",
+        "score": 0.10771884410429754
+      },
+      {
+        "disease_id": "MONDO_0005021",
+        "disease": "dilated cardiomyopathy",
+        "score": 0.10685429430278218
+      },
+      {
+        "disease_id": "MONDO_0004496",
+        "disease": "myocarditis",
+        "score": 0.10203269733069381
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "IL18",
+    "ensembl_id": "ENSG00000150782",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.11274236197881643
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "IL10",
+    "ensembl_id": "ENSG00000136634",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005068",
+        "disease": "myocardial infarction",
+        "score": 0.10501398096613458
+      },
+      {
+        "disease_id": "MONDO_0004995",
+        "disease": "cardiovascular disorder",
+        "score": 0.09760566513339583
+      },
+      {
+        "disease_id": "MONDO_0004781",
+        "disease": "acute myocardial infarction",
+        "score": 0.0806707756016282
+      },
+      {
+        "disease_id": "MONDO_0005311",
+        "disease": "atherosclerosis",
+        "score": 0.08032092940159695
+      },
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.07800108709878203
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "TGFB1",
+    "ensembl_id": "ENSG00000105329",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.5853550282798907
+      },
+      {
+        "disease_id": "MONDO_0004995",
+        "disease": "cardiovascular disorder",
+        "score": 0.5275501732964502
+      },
+      {
+        "disease_id": "MONDO_0005068",
+        "disease": "myocardial infarction",
+        "score": 0.5012542125870286
+      },
+      {
+        "disease_id": "MONDO_0021661",
+        "disease": "coronary atherosclerosis",
+        "score": 0.49493604822782994
+      },
+      {
+        "disease_id": "MONDO_0005267",
+        "disease": "heart disorder",
+        "score": 0.49215723347527646
+      },
+      {
+        "disease_id": "MONDO_0024644",
+        "disease": "myocardial ischemia",
+        "score": 0.3683450421725608
+      },
+      {
+        "disease_id": "EFO_0003776",
+        "disease": "coronary artery bypass",
+        "score": 0.35267592990416297
+      },
+      {
+        "disease_id": "EFO_0003951",
+        "disease": "percutaneous transluminal coronary angioplasty",
+        "score": 0.3440528047017261
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "CRP",
+    "ensembl_id": "ENSG00000132693",
+    "associations": [
+      {
+        "disease_id": "MONDO_0004995",
+        "disease": "cardiovascular disorder",
+        "score": 0.119801167718822
+      },
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.11964381731025664
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "NLRP3",
+    "ensembl_id": "ENSG00000162711",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.25889194227876855
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "CCL2",
+    "ensembl_id": "ENSG00000108691",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.11387865700316219
+      },
+      {
+        "disease_id": "MONDO_0004995",
+        "disease": "cardiovascular disorder",
+        "score": 0.10525421289005443
+      },
+      {
+        "disease_id": "MONDO_0004781",
+        "disease": "acute myocardial infarction",
+        "score": 0.0892289289388321
+      },
+      {
+        "disease_id": "MONDO_0005068",
+        "disease": "myocardial infarction",
+        "score": 0.0820837676832844
+      },
+      {
+        "disease_id": "MONDO_0024644",
+        "disease": "myocardial ischemia",
+        "score": 0.06830014904991884
+      },
+      {
+        "disease_id": "MONDO_0005021",
+        "disease": "dilated cardiomyopathy",
+        "score": 0.06185157417376857
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "CXCL8",
+    "ensembl_id": "ENSG00000169429",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.36616574730712786
+      },
+      {
+        "disease_id": "MONDO_0005068",
+        "disease": "myocardial infarction",
+        "score": 0.3600754898450003
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  },
+  {
+    "symbol": "IL17A",
+    "ensembl_id": "ENSG00000112115",
+    "associations": [
+      {
+        "disease_id": "MONDO_0005010",
+        "disease": "coronary artery disorder",
+        "score": 0.11199472315030846
+      },
+      {
+        "disease_id": "MONDO_0005021",
+        "disease": "dilated cardiomyopathy",
+        "score": 0.09573631900629503
+      },
+      {
+        "disease_id": "MONDO_0004781",
+        "disease": "acute myocardial infarction",
+        "score": 0.09368782392569538
+      },
+      {
+        "disease_id": "MONDO_0004995",
+        "disease": "cardiovascular disorder",
+        "score": 0.08973482797676231
+      },
+      {
+        "disease_id": "MONDO_0005009",
+        "disease": "congestive heart failure",
+        "score": 0.08632092277484586
+      }
+    ],
+    "source": "Open Targets Platform GraphQL"
+  }
+]

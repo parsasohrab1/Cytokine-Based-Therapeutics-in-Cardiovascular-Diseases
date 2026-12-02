@@ -1,0 +1,50 @@
+{
+  "populations": [
+    {"id": "prior_mi", "label": "Prior myocardial infarction, stable phase"},
+    {"id": "stable_cad", "label": "Stable coronary artery disease"},
+    {"id": "post_mi", "label": "Recent myocardial infarction (days to weeks)"},
+    {"id": "stemi", "label": "Acute ST-elevation myocardial infarction"},
+    {"id": "hfref", "label": "Heart failure with reduced ejection fraction"},
+    {"id": "hfpef", "label": "Heart failure with preserved ejection fraction"},
+    {"id": "ckd_cad", "label": "Chronic kidney disease with atherosclerotic risk"}
+  ],
+  "modalities": [
+    {"id": "antibody", "label": "Monoclonal antibody"},
+    {"id": "small_molecule", "label": "Small molecule"},
+    {"id": "recombinant", "label": "Recombinant protein"},
+    {"id": "broad_anti_inflammatory", "label": "Broad anti-inflammatory (no single cytokine)"}
+  ],
+  "actions": [
+    {"id": "inhibit", "label": "Inhibit"},
+    {"id": "activate", "label": "Activate or replace"}
+  ],
+  "models": [
+    {"id": "mouse", "label": "Mouse"},
+    {"id": "rat", "label": "Rat"},
+    {"id": "pig", "label": "Pig or other large animal"},
+    {"id": "human_cell", "label": "Human primary cells"},
+    {"id": "ipsc", "label": "Human iPSC-derived cells"},
+    {"id": "human_tissue", "label": "Human tissue or explant"},
+    {"id": "none", "label": "No preclinical model recorded"}
+  ],
+  "endpoint_classes": [
+    {"id": "hard_cv", "label": "Hard cardiovascular outcome (MACE, death, hospitalization)"},
+    {"id": "surrogate", "label": "Surrogate (biomarker, imaging, salvage index)"},
+    {"id": "mechanistic", "label": "Mechanistic readout only"}
+  ],
+  "biomarkers": [
+    "hs-CRP",
+    "CRP",
+    "IL-6",
+    "IL-1beta",
+    "IL-18",
+    "TNF",
+    "CCL2",
+    "IL-8",
+    "TGF-beta",
+    "IL-10",
+    "IL-17A",
+    "none"
+  ],
+  "phases": [1, 2, 3, 4]
+}

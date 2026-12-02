@@ -1,0 +1,191 @@
+[
+  {
+    "landmark_id": "CANTOS",
+    "pmid": "28845751",
+    "doi": "10.1056/nejmoa1707914",
+    "title": "Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease.",
+    "year": 2017,
+    "journal": "N Engl J Med",
+    "source": "Europe PMC"
+  },
+  {
+    "landmark_id": "CIRT",
+    "pmid": "30415610",
+    "doi": "10.1056/nejmoa1809798",
+    "title": "Low-Dose Methotrexate for the Prevention of Atherosclerotic Events.",
+    "year": 2019,
+    "journal": "N Engl J Med",
+    "source": "Europe PMC"
+  },
+  {
+    "landmark_id": "ATTACH",
+    "pmid": "12796126",
+    "doi": "10.1161/01.cir.0000077913.60364.d2",
+    "title": "Randomized, double-blind, placebo-controlled, pilot trial of infliximab, a chimeric monoclonal antibody to tumor necrosis factor-alpha, in patients with moderate-to-severe heart failure: results of the anti-TNF Therapy Against Congestive Heart Failure (ATTACH) trial.",
+    "year": 2003,
+    "journal": "Circulation",
+    "source": "Europe PMC"
+  },
+  {
+    "landmark_id": "RENEWAL",
+    "pmid": "15023878",
+    "doi": "10.1161/01.cir.0000124490.27666.b2",
+    "title": "Targeted anticytokine therapy in patients with chronic heart failure: results of the Randomized Etanercept Worldwide Evaluation (RENEWAL).",
+    "year": 2004,
+    "journal": "Circulation",
+    "source": "Europe PMC"
+  },
+  {
+    "landmark_id": "VCUART",
+    "pmid": "20451681",
+    "doi": "10.1016/j.amjcard.2009.12.059",
+    "title": "Interleukin-1 blockade with anakinra to prevent adverse cardiac remodeling after acute myocardial infarction (Virginia Commonwealth University Anakinra Remodeling Trial [VCU-ART] Pilot study).",
+    "year": 2010,
+    "journal": "Am J Cardiol",
+    "source": "Europe PMC"
+  },
+  {
+    "landmark_id": "ASSAIL",
+    "pmid": "33858620",
+    "doi": "10.1016/j.jacc.2021.02.049",
+    "title": "Randomized Trial of Interleukin-6 Receptor Inhibition in Patients With\u00a0Acute ST-Segment Elevation Myocardial Infarction.",
+    "year": 2021,
+    "journal": "J Am Coll Cardiol",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42998552",
+    "doi": "10.1016/j.cyto.2026.157226",
+    "title": "The pathological role of chemokines and chemokine receptors in diabetic vascular disease.",
+    "year": "2026",
+    "journal": "Cytokine",
+    "query": "cytokine cardiovascular disease review",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42896447",
+    "doi": "10.1016/j.cytogfr.2026.101535",
+    "title": "Fibroblast growth factor in pancreatic development, homeostasis, and disease.",
+    "year": "2026",
+    "journal": "Cytokine Growth Factor Rev",
+    "query": "cytokine cardiovascular disease review",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "43101213",
+    "doi": "10.31083/rcm53554",
+    "title": "The Importance of Th17 Lymphocytes in the Pathogenesis of Atherosclerosis.",
+    "year": "2026",
+    "journal": "Rev Cardiovasc Med",
+    "query": "cytokine cardiovascular disease review",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "43100618",
+    "doi": "10.3389/fcvm.2026.1993637",
+    "title": "Clonal haematopoiesis of indeterminate potential and postoperative neuroinflammation in cardiac surgery: a hypothesis-generating review.",
+    "year": "2026",
+    "journal": "Front Cardiovasc Med",
+    "query": "cytokine cardiovascular disease review",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "43091890",
+    "doi": "10.3390/ijms272210264",
+    "title": "Three Pathogenic Axes Underlying Prurigo Nodularis and Its Systemic Comorbidities.",
+    "year": "2026",
+    "journal": "Int J Mol Sci",
+    "query": "cytokine cardiovascular disease review",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42976326",
+    "doi": "10.1039/d6an00857g",
+    "title": "Toward detection of heart failure: development of a sensitive fluorescent kit for clinical sST2 detection.",
+    "year": "2026",
+    "journal": "Analyst",
+    "query": "interleukin-1 heart failure",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "43007530",
+    "doi": "10.1007/s11033-026-13152-4",
+    "title": "Interleukin-6, soluble interleukin-6 receptor, and outcomes after transcatheter aortic valve implantation: an exploratory biomarker substudy of a prospective multicenter cohort.",
+    "year": "2026",
+    "journal": "Mol Biol Rep",
+    "query": "interleukin-1 heart failure",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42999691",
+    "doi": "10.1016/j.ahjo.2026.100987",
+    "title": "Comment on \"Proteomic markers associated with blood pressure, hypertension, and treatment-resistant hypertension\".",
+    "year": "2026",
+    "journal": "Am Heart J Plus",
+    "query": "interleukin-1 heart failure",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "43009172",
+    "doi": "10.1080/0886022x.2026.2731733",
+    "title": "Correlation between proteinuria and cardiac biomarker levels in kidney transplant recipients.",
+    "year": "2026",
+    "journal": "Ren Fail",
+    "query": "interleukin-1 heart failure",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42985589",
+    "doi": "10.31083/rcm52463",
+    "title": "Exploration of the Pathogenesis and Treatment of Heart Failure.",
+    "year": "2026",
+    "journal": "Rev Cardiovasc Med",
+    "query": "interleukin-1 heart failure",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "43101213",
+    "doi": "10.31083/rcm53554",
+    "title": "The Importance of Th17 Lymphocytes in the Pathogenesis of Atherosclerosis.",
+    "year": "2026",
+    "journal": "Rev Cardiovasc Med",
+    "query": "interleukin-6 atherosclerosis",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42763989",
+    "doi": "10.1016/j.atherosclerosis.2026.121903",
+    "title": "Lipoprotein(a) in acute myocardial infarction - insights from the randomised ASSAIL-MI trial.",
+    "year": "2026",
+    "journal": "Atherosclerosis",
+    "query": "interleukin-6 atherosclerosis",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "43034796",
+    "doi": "10.2147/dddt.s625136",
+    "title": "Role of the Tregs-Endothelial Cell Interaction Network in Immune Microenvironment Remodeling and Targeted Intervention in Cardiovascular Diseases.",
+    "year": "2026",
+    "journal": "Drug Des Devel Ther",
+    "query": "interleukin-6 atherosclerosis",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42974878",
+    "doi": "10.1093/eurjpc/zwag337",
+    "title": "The interplay of fibrinogen and lipoprotein(a) with 20-year atherosclerotic cardiovascular disease risk: a path analysis within the ATTICA study (2002-2022).",
+    "year": "2026",
+    "journal": "Eur J Prev Cardiol",
+    "query": "interleukin-6 atherosclerosis",
+    "source": "Europe PMC"
+  },
+  {
+    "pmid": "42631470",
+    "doi": "10.36721/pjps.2026.39.11.304.1",
+    "title": "&lt;b&gt;Associations between inflammatory markers and myocardial injury in patients treated with pitavastatin&lt;/b&gt; : &lt;b&gt;A retrospective clinical study&lt;/b&gt;.",
+    "year": "2026",
+    "journal": "Pak J Pharm Sci",
+    "query": "interleukin-6 atherosclerosis",
+    "source": "Europe PMC"
+  }
+]

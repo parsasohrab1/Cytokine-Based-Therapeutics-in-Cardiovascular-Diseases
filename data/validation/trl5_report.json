@@ -1,0 +1,504 @@
+{
+  "product": "CardioCytokineTx",
+  "claim": "TRL 5 software subsystem: evidence policy and data adapters validated on public cardiovascular trial, protein, pathway, and registry records.",
+  "not_claimed": "Not a medical device. Not prospectively validated in a clinic. Synthetic labels are not clinical outcomes.",
+  "gates": {
+    "landmark_band_accuracy_min": 0.8,
+    "novel_band_accuracy_min": 0.75,
+    "registry_trial_min": 25,
+    "uniprot_min": 8,
+    "resolved_landmark_pmid_min": 7,
+    "synthetic_protocol_min": 100,
+    "synthetic_study_min": 150,
+    "real_source_min": 4
+  },
+  "checks": {
+    "landmark_accuracy": true,
+    "novel_accuracy": true,
+    "registry_trials": true,
+    "uniprot": true,
+    "resolved_pmids": true,
+    "synthetic_protocols": true,
+    "synthetic_studies": true,
+    "real_sources": true,
+    "synthetic_schema": true,
+    "mapper_il1b_has_cantos": true,
+    "mapper_il1b_has_registry": true,
+    "synthetic_score_not_constant": true
+  },
+  "passed": true,
+  "splits": {
+    "landmark": {
+      "n": 10,
+      "accuracy": 1.0,
+      "misses": []
+    },
+    "novel": {
+      "n": 14,
+      "accuracy": 1.0,
+      "misses": []
+    }
+  },
+  "leave_one_out": [
+    {
+      "id": "LM-CANTOS",
+      "hidden": [
+        "CANTOS"
+      ],
+      "full_band": "high",
+      "full_score": 82,
+      "loo_band": "moderate",
+      "loo_score": 56,
+      "dropped": true
+    },
+    {
+      "id": "LM-CANTOS-CAD",
+      "hidden": [
+        "CANTOS"
+      ],
+      "full_band": "high",
+      "full_score": 77,
+      "loo_band": "moderate",
+      "loo_score": 51,
+      "dropped": true
+    },
+    {
+      "id": "LM-ATTACH",
+      "hidden": [
+        "ATTACH"
+      ],
+      "full_band": "low",
+      "full_score": 1,
+      "loo_band": "low",
+      "loo_score": 19,
+      "dropped": true
+    },
+    {
+      "id": "LM-RENEWAL",
+      "hidden": [
+        "RENEWAL"
+      ],
+      "full_band": "low",
+      "full_score": 0,
+      "loo_band": "low",
+      "loo_score": 0,
+      "dropped": false
+    },
+    {
+      "id": "LM-CIRT",
+      "hidden": [
+        "CIRT"
+      ],
+      "full_band": "low",
+      "full_score": 0,
+      "loo_band": "low",
+      "loo_score": 6,
+      "dropped": true
+    },
+    {
+      "id": "LM-COLCOT",
+      "hidden": [
+        "COLCOT"
+      ],
+      "full_band": "high",
+      "full_score": 75,
+      "loo_band": "moderate",
+      "loo_score": 49,
+      "dropped": true
+    },
+    {
+      "id": "LM-LODOCO2",
+      "hidden": [
+        "LODOCO2"
+      ],
+      "full_band": "high",
+      "full_score": 75,
+      "loo_band": "moderate",
+      "loo_score": 49,
+      "dropped": true
+    },
+    {
+      "id": "LM-RESCUE",
+      "hidden": [
+        "RESCUE"
+      ],
+      "full_band": "moderate",
+      "full_score": 67,
+      "loo_band": "moderate",
+      "loo_score": 55,
+      "dropped": true
+    },
+    {
+      "id": "LM-ASSAIL",
+      "hidden": [
+        "ASSAIL"
+      ],
+      "full_band": "moderate",
+      "full_score": 65,
+      "loo_band": "moderate",
+      "loo_score": 53,
+      "dropped": true
+    },
+    {
+      "id": "LM-VCUART",
+      "hidden": [
+        "VCUART"
+      ],
+      "full_band": "moderate",
+      "full_score": 65,
+      "loo_band": "moderate",
+      "loo_score": 61,
+      "dropped": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "LM-CANTOS",
+      "split": "landmark",
+      "expected_band": "high",
+      "band": "high",
+      "feasibility": 82,
+      "evidence_level": "direct_hard_positive",
+      "retrieved": [
+        "CANTOS",
+        "COLCOT",
+        "LODOCO2",
+        "VCUART"
+      ],
+      "pass": true,
+      "rationale": "Same drug, population and hard endpoint as CANTOS, which reduced MACE."
+    },
+    {
+      "id": "LM-CANTOS-CAD",
+      "split": "landmark",
+      "expected_band": "high",
+      "band": "high",
+      "feasibility": 77,
+      "evidence_level": "direct_hard_positive",
+      "retrieved": [
+        "CANTOS",
+        "COLCOT",
+        "LODOCO2"
+      ],
+      "pass": true,
+      "rationale": "Stable CAD is the same chronic atherosclerotic setting as the CANTOS population."
+    },
+    {
+      "id": "LM-ATTACH",
+      "split": "landmark",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 1,
+      "evidence_level": "direct_harm",
+      "retrieved": [
+        "ATTACH",
+        "RENEWAL"
+      ],
+      "pass": true,
+      "rationale": "Infliximab worsened outcomes in HFrEF in ATTACH."
+    },
+    {
+      "id": "LM-RENEWAL",
+      "split": "landmark",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 0,
+      "evidence_level": "direct_harm",
+      "retrieved": [
+        "ATTACH",
+        "RENEWAL"
+      ],
+      "pass": true,
+      "rationale": "Etanercept was futile in HFrEF, and infliximab in the same population caused harm."
+    },
+    {
+      "id": "LM-CIRT",
+      "split": "landmark",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 0,
+      "evidence_level": "direct_neutral",
+      "retrieved": [
+        "CIRT"
+      ],
+      "pass": true,
+      "rationale": "Methotrexate did not reduce events. CRP is not the causal target."
+    },
+    {
+      "id": "LM-COLCOT",
+      "split": "landmark",
+      "expected_band": "high",
+      "band": "high",
+      "feasibility": 75,
+      "evidence_level": "direct_hard_positive",
+      "retrieved": [
+        "COLCOT",
+        "LODOCO2"
+      ],
+      "pass": true,
+      "rationale": "Colchicine reduced events after MI in COLCOT. The match is the drug, not a selective antibody."
+    },
+    {
+      "id": "LM-LODOCO2",
+      "split": "landmark",
+      "expected_band": "high",
+      "band": "high",
+      "feasibility": 75,
+      "evidence_level": "direct_hard_positive",
+      "retrieved": [
+        "COLCOT",
+        "LODOCO2"
+      ],
+      "pass": true,
+      "rationale": "Colchicine reduced events in chronic coronary disease in LoDoCo2."
+    },
+    {
+      "id": "LM-RESCUE",
+      "split": "landmark",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 67,
+      "evidence_level": "direct_surrogate",
+      "retrieved": [
+        "RESCUE"
+      ],
+      "pass": true,
+      "rationale": "Ziltivekimab lowered hs-CRP. The primary endpoint is a surrogate, so the band is capped."
+    },
+    {
+      "id": "LM-ASSAIL",
+      "split": "landmark",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 65,
+      "evidence_level": "direct_surrogate",
+      "retrieved": [
+        "ASSAIL"
+      ],
+      "pass": true,
+      "rationale": "Tocilizumab improved a STEMI salvage surrogate. Hard events were not shown."
+    },
+    {
+      "id": "LM-VCUART",
+      "split": "landmark",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 65,
+      "evidence_level": "direct_surrogate",
+      "retrieved": [
+        "CANTOS",
+        "COLCOT",
+        "VCUART"
+      ],
+      "pass": true,
+      "rationale": "Anakinra lowered CRP after STEMI in a small pilot. Event reduction is not established."
+    },
+    {
+      "id": "NV-IL18",
+      "split": "novel",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 41,
+      "evidence_level": "none",
+      "retrieved": [],
+      "pass": true,
+      "rationale": "IL-18 has cohort associations only. A phase 2 surrogate study is plausible and unproven."
+    },
+    {
+      "id": "NV-IL10",
+      "split": "novel",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 18,
+      "evidence_level": "none",
+      "retrieved": [],
+      "pass": true,
+      "rationale": "Recombinant IL-10 agonism in HFrEF has no human outcome bridge."
+    },
+    {
+      "id": "NV-IL17",
+      "split": "novel",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 18,
+      "evidence_level": "none",
+      "retrieved": [],
+      "pass": true,
+      "rationale": "Mouse-only IL-17A biology is not a basis for a phase 3 event trial."
+    },
+    {
+      "id": "NV-IL1B-NEW",
+      "split": "novel",
+      "expected_band": "high",
+      "band": "high",
+      "feasibility": 82,
+      "evidence_level": "direct_hard_positive",
+      "retrieved": [
+        "CANTOS",
+        "COLCOT",
+        "LODOCO2",
+        "VCUART"
+      ],
+      "pass": true,
+      "rationale": "A new IL-1\u03b2 antibody in the CANTOS population inherits direct class evidence."
+    },
+    {
+      "id": "NV-TNF-NEW",
+      "split": "novel",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 1,
+      "evidence_level": "direct_harm",
+      "retrieved": [
+        "ATTACH",
+        "RENEWAL"
+      ],
+      "pass": true,
+      "rationale": "Any TNF inhibitor in HFrEF meets the ATTACH harm evidence."
+    },
+    {
+      "id": "NV-IL6-P2",
+      "split": "novel",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 67,
+      "evidence_level": "direct_surrogate",
+      "retrieved": [
+        "RESCUE"
+      ],
+      "pass": true,
+      "rationale": "IL-6 ligand blockade has surrogate evidence (RESCUE), not a completed event trial."
+    },
+    {
+      "id": "NV-TGFB",
+      "split": "novel",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 30,
+      "evidence_level": "none",
+      "retrieved": [],
+      "pass": true,
+      "rationale": "TGF-\u03b2 effects in fibrosis are context-dependent and this protocol is mouse-only."
+    },
+    {
+      "id": "NV-CCL2",
+      "split": "novel",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 46,
+      "evidence_level": "none",
+      "retrieved": [],
+      "pass": true,
+      "rationale": "CCL2 has a human observational remodeling bridge and a phase 2 surrogate design."
+    },
+    {
+      "id": "NV-CXCL8",
+      "split": "novel",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 20,
+      "evidence_level": "none",
+      "retrieved": [],
+      "pass": true,
+      "rationale": "Cell-culture IL-8 biology does not support a phase 3 event trial."
+    },
+    {
+      "id": "NV-NLRP3",
+      "split": "novel",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 54,
+      "evidence_level": "related_hard_positive",
+      "retrieved": [
+        "COLCOT",
+        "LODOCO2"
+      ],
+      "pass": true,
+      "rationale": "Selective NLRP3 inhibition only has indirect colchicine evidence, so a phase 3 jump stays moderate."
+    },
+    {
+      "id": "NV-MTX",
+      "split": "novel",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 0,
+      "evidence_level": "direct_neutral",
+      "retrieved": [
+        "CIRT"
+      ],
+      "pass": true,
+      "rationale": "Repeating a neutral broad anti-inflammatory outcome trial is low feasibility."
+    },
+    {
+      "id": "NV-IL6R-P3",
+      "split": "novel",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 56,
+      "evidence_level": "related_surrogate",
+      "retrieved": [
+        "ASSAIL"
+      ],
+      "pass": true,
+      "rationale": "IL-6R evidence in this set is a STEMI surrogate, not a prior-MI outcome trial."
+    },
+    {
+      "id": "NV-IL1B-HF",
+      "split": "novel",
+      "expected_band": "low",
+      "band": "low",
+      "feasibility": 32,
+      "evidence_level": "none",
+      "retrieved": [],
+      "pass": true,
+      "rationale": "CANTOS does not transfer to HFrEF. A mouse-only phase 3 event study is overreaching."
+    },
+    {
+      "id": "NV-ANAKINRA-POSTMI",
+      "split": "novel",
+      "expected_band": "moderate",
+      "band": "moderate",
+      "feasibility": 61,
+      "evidence_level": "related_hard_positive",
+      "retrieved": [
+        "CANTOS",
+        "COLCOT",
+        "LODOCO2",
+        "VCUART"
+      ],
+      "pass": true,
+      "rationale": "Acute post-MI anakinra is near the STEMI surrogate pilots and only related to CANTOS."
+    }
+  ],
+  "synthetic_engine_bands": {
+    "high": 3,
+    "low": 63,
+    "moderate": 54
+  },
+  "synthetic_rubric_bands": {
+    "high": 2,
+    "low": 87,
+    "moderate": 31
+  },
+  "real_counts": {
+    "europepmc_landmarks": 9,
+    "clinical_trials": 307,
+    "uniprot": 14,
+    "ncbi_gene": 14,
+    "opentargets": 14,
+    "reactome": 6,
+    "chembl": 9,
+    "europepmc": 21
+  },
+  "resolved_landmark_pmids": 9,
+  "real_files": [
+    "clinical_trials.json",
+    "uniprot.json",
+    "ncbi_gene.json",
+    "opentargets.json",
+    "reactome.json",
+    "chembl.json",
+    "europepmc.json"
+  ],
+  "schema_failures": []
+}

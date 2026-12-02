@@ -1,0 +1,602 @@
+[
+  {
+    "panel_id": "BIO-001",
+    "synthetic": true,
+    "gene": "IL1RN",
+    "biomarker": "hs-CRP",
+    "matrix": "tissue",
+    "assay": "ELISA",
+    "cv_percent": 15.7,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-002",
+    "synthetic": true,
+    "gene": "CXCL8",
+    "biomarker": "IL-1beta",
+    "matrix": "serum",
+    "assay": "ELISA",
+    "cv_percent": 15.3,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-003",
+    "synthetic": true,
+    "gene": "CCL2",
+    "biomarker": "IL-8",
+    "matrix": "serum",
+    "assay": "SIMOA",
+    "cv_percent": 4.7,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-004",
+    "synthetic": true,
+    "gene": "IL1A",
+    "biomarker": "TGF-beta",
+    "matrix": "serum",
+    "assay": "ELISA",
+    "cv_percent": 10.5,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-005",
+    "synthetic": true,
+    "gene": "IL10",
+    "biomarker": "IL-8",
+    "matrix": "serum",
+    "assay": "MSD",
+    "cv_percent": 10.2,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-006",
+    "synthetic": true,
+    "gene": "IL1A",
+    "biomarker": "hs-CRP",
+    "matrix": "serum",
+    "assay": "MSD",
+    "cv_percent": 9.0,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-007",
+    "synthetic": true,
+    "gene": "CXCL8",
+    "biomarker": "IL-1beta",
+    "matrix": "tissue",
+    "assay": "PEA",
+    "cv_percent": 13.5,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-008",
+    "synthetic": true,
+    "gene": "IL10",
+    "biomarker": "CCL2",
+    "matrix": "tissue",
+    "assay": "ELISA",
+    "cv_percent": 8.8,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-009",
+    "synthetic": true,
+    "gene": "IL18",
+    "biomarker": "IL-6",
+    "matrix": "plasma",
+    "assay": "ELISA",
+    "cv_percent": 15.3,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-010",
+    "synthetic": true,
+    "gene": "IL17A",
+    "biomarker": "TGF-beta",
+    "matrix": "plasma",
+    "assay": "SIMOA",
+    "cv_percent": 6.1,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-011",
+    "synthetic": true,
+    "gene": "CRP",
+    "biomarker": "IL-18",
+    "matrix": "tissue",
+    "assay": "SIMOA",
+    "cv_percent": 12.1,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-012",
+    "synthetic": true,
+    "gene": "IL1RN",
+    "biomarker": "CCL2",
+    "matrix": "serum",
+    "assay": "MSD",
+    "cv_percent": 5.5,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-013",
+    "synthetic": true,
+    "gene": "IL1RN",
+    "biomarker": "IL-17A",
+    "matrix": "serum",
+    "assay": "ELISA",
+    "cv_percent": 9.0,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-014",
+    "synthetic": true,
+    "gene": "IL1RN",
+    "biomarker": "IL-18",
+    "matrix": "plasma",
+    "assay": "SIMOA",
+    "cv_percent": 12.0,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-015",
+    "synthetic": true,
+    "gene": "IL1RN",
+    "biomarker": "IL-8",
+    "matrix": "serum",
+    "assay": "ELISA",
+    "cv_percent": 8.1,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-016",
+    "synthetic": true,
+    "gene": "IL18",
+    "biomarker": "IL-17A",
+    "matrix": "serum",
+    "assay": "PEA",
+    "cv_percent": 4.3,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-017",
+    "synthetic": true,
+    "gene": "IL1B",
+    "biomarker": "IL-18",
+    "matrix": "serum",
+    "assay": "SIMOA",
+    "cv_percent": 4.1,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-018",
+    "synthetic": true,
+    "gene": "IL10",
+    "biomarker": "IL-17A",
+    "matrix": "plasma",
+    "assay": "MSD",
+    "cv_percent": 13.7,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-019",
+    "synthetic": true,
+    "gene": "TNF",
+    "biomarker": "CRP",
+    "matrix": "serum",
+    "assay": "ELISA",
+    "cv_percent": 4.6,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-020",
+    "synthetic": true,
+    "gene": "TNF",
+    "biomarker": "TNF",
+    "matrix": "plasma",
+    "assay": "MSD",
+    "cv_percent": 12.8,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-021",
+    "synthetic": true,
+    "gene": "CXCL8",
+    "biomarker": "hs-CRP",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 10.0,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-022",
+    "synthetic": true,
+    "gene": "IL10",
+    "biomarker": "TNF",
+    "matrix": "plasma",
+    "assay": "PEA",
+    "cv_percent": 5.2,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-023",
+    "synthetic": true,
+    "gene": "CXCL8",
+    "biomarker": "none",
+    "matrix": "plasma",
+    "assay": "ELISA",
+    "cv_percent": 13.9,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-024",
+    "synthetic": true,
+    "gene": "IL1B",
+    "biomarker": "IL-10",
+    "matrix": "plasma",
+    "assay": "ELISA",
+    "cv_percent": 16.7,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-025",
+    "synthetic": true,
+    "gene": "CXCL8",
+    "biomarker": "IL-10",
+    "matrix": "serum",
+    "assay": "MSD",
+    "cv_percent": 13.8,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-026",
+    "synthetic": true,
+    "gene": "IL10",
+    "biomarker": "IL-17A",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 7.7,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-027",
+    "synthetic": true,
+    "gene": "IL1B",
+    "biomarker": "IL-10",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 6.0,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-028",
+    "synthetic": true,
+    "gene": "IL1B",
+    "biomarker": "IL-17A",
+    "matrix": "tissue",
+    "assay": "ELISA",
+    "cv_percent": 8.6,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-029",
+    "synthetic": true,
+    "gene": "IL1A",
+    "biomarker": "IL-8",
+    "matrix": "tissue",
+    "assay": "SIMOA",
+    "cv_percent": 15.6,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-030",
+    "synthetic": true,
+    "gene": "TGFB1",
+    "biomarker": "IL-1beta",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 12.1,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-031",
+    "synthetic": true,
+    "gene": "TNF",
+    "biomarker": "IL-17A",
+    "matrix": "plasma",
+    "assay": "PEA",
+    "cv_percent": 4.4,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-032",
+    "synthetic": true,
+    "gene": "IL18",
+    "biomarker": "hs-CRP",
+    "matrix": "serum",
+    "assay": "MSD",
+    "cv_percent": 16.0,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-033",
+    "synthetic": true,
+    "gene": "TGFB1",
+    "biomarker": "none",
+    "matrix": "serum",
+    "assay": "PEA",
+    "cv_percent": 8.3,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-034",
+    "synthetic": true,
+    "gene": "IL6R",
+    "biomarker": "IL-10",
+    "matrix": "plasma",
+    "assay": "MSD",
+    "cv_percent": 14.6,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-035",
+    "synthetic": true,
+    "gene": "CCL2",
+    "biomarker": "IL-17A",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 11.5,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-036",
+    "synthetic": true,
+    "gene": "CCL2",
+    "biomarker": "TGF-beta",
+    "matrix": "serum",
+    "assay": "PEA",
+    "cv_percent": 16.2,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-037",
+    "synthetic": true,
+    "gene": "CXCL8",
+    "biomarker": "IL-6",
+    "matrix": "plasma",
+    "assay": "MSD",
+    "cv_percent": 3.8,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-038",
+    "synthetic": true,
+    "gene": "IL1B",
+    "biomarker": "IL-8",
+    "matrix": "serum",
+    "assay": "PEA",
+    "cv_percent": 15.4,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-039",
+    "synthetic": true,
+    "gene": "TNF",
+    "biomarker": "IL-17A",
+    "matrix": "plasma",
+    "assay": "PEA",
+    "cv_percent": 8.9,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-040",
+    "synthetic": true,
+    "gene": "IL1RN",
+    "biomarker": "IL-10",
+    "matrix": "tissue",
+    "assay": "SIMOA",
+    "cv_percent": 5.3,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-041",
+    "synthetic": true,
+    "gene": "TGFB1",
+    "biomarker": "CCL2",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 16.8,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-042",
+    "synthetic": true,
+    "gene": "CCL2",
+    "biomarker": "IL-18",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 7.7,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-043",
+    "synthetic": true,
+    "gene": "CXCL8",
+    "biomarker": "IL-18",
+    "matrix": "plasma",
+    "assay": "ELISA",
+    "cv_percent": 6.6,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-044",
+    "synthetic": true,
+    "gene": "IL18",
+    "biomarker": "IL-18",
+    "matrix": "tissue",
+    "assay": "ELISA",
+    "cv_percent": 9.2,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-045",
+    "synthetic": true,
+    "gene": "TGFB1",
+    "biomarker": "CRP",
+    "matrix": "tissue",
+    "assay": "ELISA",
+    "cv_percent": 8.9,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-046",
+    "synthetic": true,
+    "gene": "IL17A",
+    "biomarker": "TNF",
+    "matrix": "tissue",
+    "assay": "SIMOA",
+    "cv_percent": 3.8,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-047",
+    "synthetic": true,
+    "gene": "NLRP3",
+    "biomarker": "IL-6",
+    "matrix": "serum",
+    "assay": "ELISA",
+    "cv_percent": 12.2,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-048",
+    "synthetic": true,
+    "gene": "IL18",
+    "biomarker": "IL-17A",
+    "matrix": "tissue",
+    "assay": "MSD",
+    "cv_percent": 17.5,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-049",
+    "synthetic": true,
+    "gene": "IL1A",
+    "biomarker": "IL-17A",
+    "matrix": "plasma",
+    "assay": "ELISA",
+    "cv_percent": 15.7,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-050",
+    "synthetic": true,
+    "gene": "IL1A",
+    "biomarker": "hs-CRP",
+    "matrix": "plasma",
+    "assay": "MSD",
+    "cv_percent": 9.9,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-051",
+    "synthetic": true,
+    "gene": "TGFB1",
+    "biomarker": "IL-10",
+    "matrix": "tissue",
+    "assay": "PEA",
+    "cv_percent": 8.1,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-052",
+    "synthetic": true,
+    "gene": "CCL2",
+    "biomarker": "hs-CRP",
+    "matrix": "serum",
+    "assay": "PEA",
+    "cv_percent": 15.0,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-053",
+    "synthetic": true,
+    "gene": "IL17A",
+    "biomarker": "IL-18",
+    "matrix": "serum",
+    "assay": "PEA",
+    "cv_percent": 5.7,
+    "evidence_level": "cohort"
+  },
+  {
+    "panel_id": "BIO-054",
+    "synthetic": true,
+    "gene": "TGFB1",
+    "biomarker": "CCL2",
+    "matrix": "plasma",
+    "assay": "SIMOA",
+    "cv_percent": 7.9,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-055",
+    "synthetic": true,
+    "gene": "IL17A",
+    "biomarker": "TNF",
+    "matrix": "serum",
+    "assay": "SIMOA",
+    "cv_percent": 6.1,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-056",
+    "synthetic": true,
+    "gene": "NLRP3",
+    "biomarker": "CCL2",
+    "matrix": "plasma",
+    "assay": "SIMOA",
+    "cv_percent": 14.5,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-057",
+    "synthetic": true,
+    "gene": "IL18",
+    "biomarker": "CRP",
+    "matrix": "serum",
+    "assay": "MSD",
+    "cv_percent": 13.7,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-058",
+    "synthetic": true,
+    "gene": "CRP",
+    "biomarker": "none",
+    "matrix": "tissue",
+    "assay": "PEA",
+    "cv_percent": 11.9,
+    "evidence_level": "assay_only"
+  },
+  {
+    "panel_id": "BIO-059",
+    "synthetic": true,
+    "gene": "IL1RN",
+    "biomarker": "none",
+    "matrix": "plasma",
+    "assay": "ELISA",
+    "cv_percent": 16.8,
+    "evidence_level": "pilot"
+  },
+  {
+    "panel_id": "BIO-060",
+    "synthetic": true,
+    "gene": "TGFB1",
+    "biomarker": "IL-10",
+    "matrix": "serum",
+    "assay": "SIMOA",
+    "cv_percent": 15.1,
+    "evidence_level": "assay_only"
+  }
+]

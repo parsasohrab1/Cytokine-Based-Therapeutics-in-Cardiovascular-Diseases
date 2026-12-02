@@ -1,0 +1,116 @@
+[
+  {
+    "gene": "IL1B",
+    "biomarkers": ["hs-CRP", "CRP", "IL-6", "IL-1beta"],
+    "endpoints": ["MACE", "myocardial infarction", "cardiovascular death"],
+    "support": "outcome_rct",
+    "population": "prior_mi",
+    "citation": "Ridker PM et al. NEJM 2017. PMID 28845751 (CANTOS).",
+    "note": "IL-1β blockade reduced major adverse cardiovascular events in prior MI with elevated hs-CRP."
+  },
+  {
+    "gene": "IL6",
+    "biomarkers": ["hs-CRP", "CRP", "IL-6"],
+    "endpoints": ["MACE", "hs-CRP"],
+    "support": "biomarker_rct_or_mr",
+    "citation": "Ridker PM et al. Lancet 2021. PMID 34015342 (RESCUE). IL6R Mendelian randomization supports a causal CRP path.",
+    "note": "Ligand blockade lowers hs-CRP. A completed cardiovascular outcome trial is not in this curated set."
+  },
+  {
+    "gene": "IL6R",
+    "biomarkers": ["hs-CRP", "CRP"],
+    "endpoints": ["myocardial salvage", "MACE"],
+    "support": "biomarker_rct_or_mr",
+    "citation": "Broch K et al. ASSAIL-MI, JACC 2021, resolved via Europe PMC at download. IL6R genetic evidence.",
+    "note": "Receptor blockade has a human surrogate signal in STEMI. Hard-event confirmation is separate evidence."
+  },
+  {
+    "gene": "TNF",
+    "biomarkers": ["CRP", "TNF"],
+    "endpoints": ["heart failure composite"],
+    "support": "context_failure",
+    "population": "hfref",
+    "citation": "ATTACH (infliximab) and RENEWAL (etanercept) in chronic heart failure.",
+    "note": "TNF blockade failed clinically in HFrEF and, for infliximab, caused harm at the higher dose."
+  },
+  {
+    "gene": "NLRP3",
+    "biomarkers": ["hs-CRP", "CRP"],
+    "endpoints": ["MACE"],
+    "support": "indirect_rct",
+    "citation": "Tardif JC et al. NEJM 2019. PMID 31733140 (COLCOT). Nidorf SM et al. NEJM 2020. PMID 32865380 (LoDoCo2).",
+    "note": "Colchicine reduced events and affects tubulin and the NLRP3/IL-1 axis. It is not gene-selective."
+  },
+  {
+    "gene": "IL18",
+    "biomarkers": ["IL-18", "hs-CRP"],
+    "endpoints": ["MACE"],
+    "support": "observational",
+    "citation": "Cohort associations of circulating IL-18 with cardiovascular events.",
+    "note": "No selective IL-18 outcome trial is in the curated set."
+  },
+  {
+    "gene": "CCL2",
+    "biomarkers": ["CCL2"],
+    "endpoints": ["remodeling"],
+    "support": "observational",
+    "citation": "Human and preclinical monocyte-recruitment studies after myocardial infarction.",
+    "note": "Plausible remodeling target without a curated outcome trial."
+  },
+  {
+    "gene": "CRP",
+    "biomarkers": ["hs-CRP", "CRP"],
+    "endpoints": ["MACE"],
+    "support": "noncausal_marker",
+    "citation": "Ridker PM et al. NEJM 2019. PMID 30415610 (CIRT).",
+    "note": "Lowering inflammation without a clear IL-1/IL-6 mechanism did not reduce events. CRP is the readout."
+  },
+  {
+    "gene": "TGFB1",
+    "biomarkers": ["TGF-beta"],
+    "endpoints": ["fibrosis"],
+    "support": "context_dependent",
+    "citation": "Cardiac fibrosis literature on timing-dependent TGF-β effects.",
+    "note": "Inhibition can help or harm depending on timing and cell compartment."
+  },
+  {
+    "gene": "IL10",
+    "biomarkers": ["IL-10"],
+    "endpoints": ["heart failure composite"],
+    "support": "preclinical_only",
+    "citation": "Preclinical anti-inflammatory cytokine studies.",
+    "note": "No positive HFrEF outcome trial of IL-10 replacement is curated here."
+  },
+  {
+    "gene": "IL17A",
+    "biomarkers": ["IL-17A"],
+    "endpoints": ["atherosclerosis"],
+    "support": "preclinical_only",
+    "citation": "Mouse atherosclerosis studies of IL-17A.",
+    "note": "No curated human cardiovascular outcome trial."
+  },
+  {
+    "gene": "CXCL8",
+    "biomarkers": ["IL-8"],
+    "endpoints": ["atherosclerosis"],
+    "support": "preclinical_only",
+    "citation": "Neutrophil chemokine literature.",
+    "note": "No curated human cardiovascular outcome trial."
+  },
+  {
+    "gene": "IL1RN",
+    "biomarkers": ["hs-CRP", "CRP"],
+    "endpoints": ["remodeling", "CRP"],
+    "support": "biomarker_rct_or_mr",
+    "citation": "VCU-ART anakinra pilot programme in acute myocardial infarction.",
+    "note": "IL-1 receptor antagonism lowers CRP after STEMI in small studies. Event reduction is not established here."
+  },
+  {
+    "gene": "IL1A",
+    "biomarkers": ["IL-1alpha"],
+    "endpoints": ["atherosclerosis"],
+    "support": "preclinical_only",
+    "citation": "Preclinical alarmin literature.",
+    "note": "No curated cardiovascular outcome trial of selective IL-1α blockade."
+  }
+]
